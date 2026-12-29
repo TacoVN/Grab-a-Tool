@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "grabatool",
+	"version": "${version}",
+	"name": "Grab a Tool!",
+	"description": "A simple client-side mod designed to bring essential tools to Vanilla Minecraft.",
+	"authors": [
+		"TacoVN"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/grabatool",
+		"sources": "https://github.com/TacoVN/Grab-a-Tool",
+		"issues": "https://github.com/TacoVN/Grab-a-Tool/issues"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/grabatool/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.grabatool.GrabAToolClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "grabatool.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25"
+	}
+}

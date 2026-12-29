@@ -1,0 +1,38 @@
+{
+	"required": true,
+	"package": "com.grabatool.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractDebugChartMixin",
+		"CameraMixin",
+		"ChatScreenMixin",
+		"ClientLevelMixin",
+		"CreditsAndAttributionScreenMixin",
+		"DebugColumnMixin",
+		"DebugGroupContentsMixin",
+		"DebugScreenOverlayAccessor",
+		"DebugScreenOverlayMixin",
+		"GuiGraphicsExtractorAccessor",
+		"GuiMixin",
+		"HudMixin",
+		"KeyboardHandlerMixin",
+		"MinecraftMixin",
+		"MouseHandlerMixin",
+		"MultiPlayerGameModeMixin",
+		"OptionInstanceAccessor",
+		"OptionsScreenMixin",
+		"OptionsSubScreenMixin",
+		"PauseScreenMixin",
+		"ProfilerPieChartAccessor",
+		"ProfilerPieChartMixin",
+		"SectionOcclusionGraphAccessor",
+		"ToggleKeyMappingAccessor",
+		"VideoSettingsScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
